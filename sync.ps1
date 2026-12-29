@@ -53,7 +53,7 @@ $map = [ordered]@{
   'opencode/opencode.json' = Join-Path $env:USERPROFILE '.config\opencode\opencode.json'
   'pi/models.json'     = Join-Path $env:USERPROFILE '.pi\agent\models.json'
   'pi/settings.json'   = Join-Path $env:USERPROFILE '.pi\agent\settings.json'
-  'agy/config.json'   = Join-Path $env:USERPROFILE '.gemini\config\config.json'
+#   'agy/config.json'   = Join-Path $env:USERPROFILE '.gemini\config\config.json'
   'agy/GEMINI.md'   = Join-Path $env:USERPROFILE '.gemini\config\GEMINI.md'
   'vscode/settings.json' = Join-Path $env:APPDATA 'Code\User\settings.json'
   # 'git/gitconfig' intentionally NOT synced: the live ~/.gitconfig contains

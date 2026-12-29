@@ -198,3 +198,9 @@ function config-drift {
     ""
     "提示：先跑 .\sync.ps1 把活配置备份进仓库，再 cd $repo && git add -A && git commit（sync.ps1 永不自动 commit）"
 }
+
+# --- aVim：AI-Native Neovim 启动器（带守卫：仓库存在时注册，不依赖手动配 PATH） ---
+$avimCmd = "$env:USERPROFILE\Documents\Scripts\my-vim\aVim\bin\avim.cmd"
+if (Test-Path $avimCmd) {
+    function avim { & "$env:USERPROFILE\Documents\Scripts\my-vim\aVim\bin\avim.cmd" @args }
+}
